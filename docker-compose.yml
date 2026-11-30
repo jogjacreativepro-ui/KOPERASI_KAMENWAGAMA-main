@@ -1,0 +1,14 @@
+name: koperasi-kamenwagama
+
+services:
+  app:
+    build: .
+    image: koperasi-kamenwagama:latest
+    container_name: koperasi-kamenwagama
+    restart: unless-stopped
+    env_file: .env.docker
+    volumes:
+      - storage:/var/www/html/storage
+
+volumes:
+  storage:

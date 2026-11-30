@@ -1,0 +1,5 @@
+# Otomatis dipakai saat `docker compose up` (testing lokal): buka di http://localhost:8080
+services:
+  app:
+    ports:
+      - "8080:80"

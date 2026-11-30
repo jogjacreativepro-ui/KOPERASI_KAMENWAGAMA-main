@@ -1,0 +1,10 @@
+# Dipakai di VPS: docker compose -f docker-compose.yml -f docker-compose.vps.yml up -d --build
+# Container bergabung ke network Caddy (n8n_default), tanpa membuka port ke publik.
+services:
+  app:
+    networks:
+      - n8n_default
+
+networks:
+  n8n_default:
+    external: true
